@@ -1,0 +1,5 @@
+{"ts": 1768440081.8427176, "event": "tcp.connect", "src": ["127.0.0.1", 53800], "dst": ["104.18.2.24", 80], "action": "allow", "rule_id": 0}
+{"ts": 1768440090.489814, "event": "tcp.connect", "src": ["127.0.0.1", 53807], "dst": ["104.18.2.24", 80], "action": "allow", "rule_id": 0}
+{"ts": 1768440241.4878063, "event": "tcp.connect", "src": ["127.0.0.1", 53855], "dst": ["104.18.2.24", 80], "action": "allow", "rule_id": 0}
+{"ts": 1768440442.9914556, "event": "tcp.connect", "src": ["127.0.0.1", 53889], "dst": ["104.18.3.24", 80], "action": "deny", "rule_id": 1}
+{"ts": 1768440512.9777946, "event": "tcp.connect", "src": ["127.0.0.1", 53909], "dst": ["104.18.3.24", 80], "action": "allow", "rule_id": 0}
